@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poosarla Saraswathi - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #581c87;
+      --text: #1f2937;
+      --text-muted: #4b5563;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background-color: #f3f4f6;
+      line-height: 1.5;
+      padding: 40px 20px;
+    }
+
+    .no-print-bar {
+      max-width: 800px;
+      margin: 0 auto 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 15px 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    }
+
+    .btn {
+      background-color: var(--primary);
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s;
+    }
+
+    .btn:hover {
+      background-color: #4a148c;
+    }
+
+    .back-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .back-link:hover {
+      color: var(--primary);
+    }
+
+    .resume-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 50px;
+      border-radius: 2px;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 20px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: #000;
+      margin-bottom: 5px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .contact-info a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .summary-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: justify;
+    }
+
+    .education-item, .experience-item, .project-item {
+      margin-bottom: 14px;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .item-sub {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-cols: repeat(2, 1fr);
+      gap: 8px;
+      font-size: 13px;
+    }
+
+    .skill-cat {
+      margin-bottom: 4px;
+    }
+
+    .skill-cat strong {
+      font-weight: 600;
+    }
+
+    .profile-list {
+      display: grid;
+      grid-template-cols: repeat(3, 1fr);
+      gap: 15px;
+      font-size: 13px;
+    }
+
+    /* Print styling overrides */
+    @media print {
+      body {
+        background-color: white;
+        padding: 0;
+      }
+
+      .no-print-bar {
+        display: none;
+      }
+
+      .resume-container {
+        box-shadow: none;
+        padding: 0;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top bar (only shown in browser, hidden when printing) -->
+  <div class="no-print-bar">
+    <a href="/" class="back-link">&larr; Back to Portfolio</a>
+    <button onclick="window.print()" class="btn">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"></path><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+      Print / Save as PDF
+    </button>
+  </div>
+
+  <!-- Print-ready Resume -->
+  <div class="resume-container">
+    <header>
+      <h1>Poosarla Saraswathi</h1>
+      <div class="subtitle">Visakhapatnam, India</div>
+      <div class="contact-info">
+        <a href="mailto:pusarlasaraswathi260@gmail.com">pusarlasaraswathi260@gmail.com</a>
+        <span>&bull;</span>
+        <a href="tel:+918919987863">+91 8919987863</a>
+        <span>&bull;</span>
+        <a href="https://linkedin.com/in/saraswathi-pusarla-908b302a1" target="_blank">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary-text">
+        Detail-oriented Computer Science student with a strong interest in full-stack web development and problem solving. Skilled in developing responsive web applications and passionate about learning modern technologies.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education-item">
+        <div class="item-header">
+          <span>Bachelor of Technology in Computer Science and Engineering</span>
+          <span>2023 &ndash; Present</span>
+        </div>
+        <div class="item-sub">
+          <span>Vignan's Institute of Information Technology, Visakhapatnam</span>
+          <span>CGPA: 8.11</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-cat"><strong>Languages:</strong> C, Python, Java, JavaScript</div>
+        <div class="skill-cat"><strong>Frontend:</strong> HTML5, CSS3, Bootstrap, React</div>
+        <div class="skill-cat"><strong>Backend:</strong> PHP, Flask, Node.js, Express.js</div>
+        <div class="skill-cat"><strong>Database:</strong> MySQL, MongoDB</div>
+        <div class="skill-cat"><strong>Tools:</strong> Git, GitHub, VS Code</div>
+        <div class="skill-cat"><strong>Soft Skills:</strong> Communication, Teamwork, Problem Solving, Time Management</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="experience-item">
+        <div class="item-header">
+          <span>MERN Stack Intern</span>
+          <span>May 2026 &ndash; June 2026</span>
+        </div>
+        <div class="item-sub">
+          <span>Council for Skills and Competencies (CSC India) under APSCHE</span>
+        </div>
+        <ul>
+          <li>Built full-stack web applications using the MERN stack.</li>
+          <li>Developed REST APIs and implemented CRUD operations.</li>
+          <li>Integrated MongoDB with responsive React interfaces.</li>
+        </ul>
+      </div>
+
+      <div class="experience-item" style="margin-top: 10px;">
+        <div class="item-header">
+          <span>Web Developer Intern</span>
+          <span>June 2025 &ndash; July 2025</span>
+        </div>
+        <div class="item-sub">
+          <span>Vault of Codes</span>
+        </div>
+        <ul>
+          <li>Developed responsive web pages using HTML and CSS.</li>
+          <li>Collaborated using Git and improved UI design.</li>
+          <li>Gained practical experience in web development workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project-item">
+        <div class="item-header">
+          <span>Online Voting System <i>(HTML, CSS, JavaScript, Bootstrap, PHP, MySQL)</i></span>
+        </div>
+        <ul>
+          <li>Built a secure online voting application with authentication.</li>
+          <li>Implemented vote casting and duplicate vote prevention.</li>
+          <li>Stored voting records securely using MySQL.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="item-header">
+          <span>Smart Road Safety System <i>(HTML, CSS, JavaScript)</i></span>
+        </div>
+        <ul>
+          <li>Developed a responsive road safety information portal.</li>
+          <li>Displayed nearby hospitals, alerts, and accident-prone areas.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="item-header">
+          <span>Personal Finance Tracker <i>(Python, Flask, HTML, CSS, MySQL)</i></span>
+        </div>
+        <ul>
+          <li>Developed a web application for managing daily income and expenses.</li>
+          <li>Implemented secure login and MySQL database integration.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="item-header">
+          <span>Loan Prediction System <i>(Python, Flask, Scikit-learn, HTML, CSS, MySQL)</i></span>
+        </div>
+        <ul>
+          <li>Developed a machine learning-based loan approval prediction system.</li>
+          <li>Integrated the model with Flask and a responsive web interface.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Achievements & Certifications</h2>
+      <ul>
+        <li>Infosys Springboard &ndash; Data Structures</li>
+        <li>Cisco NetAcad &ndash; Python, HTML, CSS, JavaScript</li>
+        <li>EduSkills &ndash; Web Development</li>
+        <li>Simplilearn &ndash; Web Development</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Profiles</h2>
+      <div class="profile-list">
+        <div><strong>GitHub:</strong> <a href="https://github.com/saraswathi0706" target="_blank">github.com/saraswathi0706</a></div>
+        <div><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/saraswathi-pusarla-908b302a1" target="_blank">linkedin.com/in/saraswathi-pusarla-908b302a1</a></div>
+        <div><strong>CodeChef:</strong> <a href="https://www.codechef.com/users/saraswathi766" target="_blank">codechef.com/users/saraswathi766</a></div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
